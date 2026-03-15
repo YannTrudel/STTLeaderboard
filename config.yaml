@@ -20,3 +20,7 @@ providers:
     region: eastus
   deepspeech:
     model_path: data/models/deepspeech-0.9.3-models.pbmm
+  gemini_stt:
+    model: gemini-2.0-flash
+  huggingface_api:
+    model: openai/whisper-large-v3

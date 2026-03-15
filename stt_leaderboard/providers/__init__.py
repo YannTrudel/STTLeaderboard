@@ -15,6 +15,8 @@ _provider_modules = [
     "wav2vec2",
     "deepspeech",
     "vosk_provider",
+    "gemini_stt",
+    "huggingface_api",
 ]
 
 for _mod in _provider_modules:

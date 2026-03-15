@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stt-leaderboard"
+version = "0.1.0"
+description = "Benchmark and compare Speech-to-Text providers on accuracy, speed, and cost"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "jiwer>=3.1",
+    "soundfile>=0.12",
+    "pyyaml>=6.0",
+    "python-dotenv>=1.0",
+    "streamlit>=1.30",
+    "plotly>=5.18",
+    "pandas>=2.1",
+    "requests>=2.31",
+]
+
+[project.optional-dependencies]
+cloud = [
+    "openai>=1.10",
+    "google-cloud-speech>=2.22",
+    "boto3>=1.34",
+    "azure-cognitiveservices-speech>=1.35",
+]
+local = [
+    "openai-whisper>=20231117",
+    "transformers>=4.36",
+    "torch>=2.1",
+    "vosk>=0.3.45",
+]
+all = [
+    "stt-leaderboard[cloud,local]",
+]
+dev = [
+    "pytest>=7.4",
+]
+
+[tool.setuptools.packages.find]
+include = ["stt_leaderboard*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

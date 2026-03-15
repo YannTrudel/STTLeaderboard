@@ -1,0 +1,22 @@
+language: en
+
+datasets:
+  - librispeech_test_clean_sample
+
+providers:
+  openai_whisper_api:
+    model: whisper-1
+  whisper_local:
+    model_size: base
+  wav2vec2:
+    model_name: facebook/wav2vec2-large-960h
+  vosk:
+    model_path: data/models/vosk-model-en-us-0.22
+  google_stt:
+    encoding: LINEAR16
+  aws_transcribe:
+    region: us-east-1
+  azure_speech:
+    region: eastus
+  deepspeech:
+    model_path: data/models/deepspeech-0.9.3-models.pbmm

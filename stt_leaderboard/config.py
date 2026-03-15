@@ -28,6 +28,8 @@ def load_config(path: str = "config.yaml") -> dict:
         "google_stt": "GOOGLE_APPLICATION_CREDENTIALS",
         "aws_transcribe": "AWS_ACCESS_KEY_ID",
         "azure_speech": "AZURE_SPEECH_KEY",
+        "gemini_stt": "GEMINI_API_KEY",
+        "huggingface_api": "HUGGINGFACE_API_KEY",
     }
 
     providers = cfg.get("providers", {})

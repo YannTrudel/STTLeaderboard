@@ -25,6 +25,7 @@ cloud = [
     "google-cloud-speech>=2.22",
     "boto3>=1.34",
     "azure-cognitiveservices-speech>=1.35",
+    "google-genai>=1.0",
 ]
 local = [
     "openai-whisper>=20231117",
